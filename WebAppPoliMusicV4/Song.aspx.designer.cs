@@ -1,4 +1,4 @@
-﻿//------------------------------------------------------------------------------
+//------------------------------------------------------------------------------
 // <generado automáticamente>
 //     Este código fue generado por una herramienta.
 //
@@ -13,6 +13,8 @@ namespace WebAppPoliMusicV4
 
     public partial class Song
     {
+        protected global::System.Web.UI.WebControls.Label lblRestMessage;
+        protected global::System.Web.UI.WebControls.GridView gridViewSongRestXml;
 
         /// <summary>
         /// Control lblMessage.
@@ -42,3 +44,5 @@ namespace WebAppPoliMusicV4
         protected global::System.Web.UI.WebControls.GridView gridViewSong1;
     }
 }
+
+

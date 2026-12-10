@@ -1,0 +1,33 @@
+﻿@{
+    ViewBag.Title = "PoliMusic REST + XML";
+}
+<main>
+    <section class="row" aria-labelledby="aspnetTitle">
+        <h1 id="aspnetTitle">PoliMusic Samira Arizaga</h1>
+        <p class="lead">Web API REST + XML para la gestión de canciones (tabla TBL_SONG) construida con ASP.NET Web API 2 sobre .NET Framework 4.8.</p>
+        <p><a href="~/Help" class="btn btn-primary btn-md">Ver documentación API &raquo;</a></p>
+    </section>
+    <div class="row">
+        <section class="col-md-4" aria-labelledby="gettingStartedTitle">
+            <h2 id="gettingStartedTitle">Endpoints disponibles</h2>
+            <ul>
+                <li><code>GET /api/song</code> &rarr; lista todas las canciones</li>
+                <li><code>GET /api/song/{id}</code> &rarr; una canción por ID</li>
+                <li><code>POST /api/song</code> &rarr; crea una canción</li>
+                <li><code>PUT /api/song/{id}</code> &rarr; actualiza una canción</li>
+                <li><code>DELETE /api/song/{id}</code> &rarr; elimina una canción</li>
+            </ul>
+        </section>
+        <section class="col-md-4" aria-labelledby="librariesTitle">
+            <h2 id="librariesTitle">Formato de respuesta</h2>
+            <p>El servicio responde en XML, por lo que todas las peticiones deben enviar la cabecera
+            <code>Accept: application/xml</code> y, en el caso de POST y PUT, el cuerpo en XML.</p>
+        </section>
+        <section class="col-md-4" aria-labelledby="hostingTitle">
+            <h2 id="hostingTitle">Arquitectura</h2>
+            <p>El proyecto está organizado en capas simples: <strong>Models</strong> (entidad Song),
+            <strong>Repositories</strong> (acceso a datos con ADO.NET y SQL directo) y
+            <strong>Controllers</strong> (exposición de las operaciones CRUD).</p>
+        </section>
+    </div>
+</main>
